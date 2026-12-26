@@ -1,0 +1,15 @@
+[package]
+name = "mermaid-kit"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+rune-mermaid = { git = "https://github.com/cortexkit/rune.git", rev = "edc7f0841f51ead3a619688da41560cd50e86678" }
+rune-highlights = { git = "https://github.com/cortexkit/rune.git", rev = "edc7f0841f51ead3a619688da41560cd50e86678" }
+# Use the Rust implementation so the Linux cross-build needs no Apple C compiler.
+blake3 = { version = "1", features = ["pure"] }

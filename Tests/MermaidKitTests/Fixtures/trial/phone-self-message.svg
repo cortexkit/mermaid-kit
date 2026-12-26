@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134.38" height="151" viewBox="0 0 134.38 151">
+  <g>
+    <path d="M37.5 35.5 L37.5 115.5" fill="none" stroke="#c9cbcd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M37.5 77.5 L67.5 77.5 L67.5 95.5 L47.5 95.5" fill="none" stroke="#858689" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M37.5 95.5 L46.5 91.5 L46.5 99.5 Z" fill="#858689"/>
+    <path d="M69.5 1.5 L70.54 1.64 L71.5 2.04 L72.33 2.67 L72.96 3.5 L73.36 4.46 L73.5 5.5 L73.5 31.5 L73.36 32.54 L72.96 33.5 L72.33 34.33 L71.5 34.96 L70.54 35.36 L69.5 35.5 L5.5 35.5 L4.46 35.36 L3.5 34.96 L2.67 34.33 L2.04 33.5 L1.64 32.54 L1.5 31.5 L1.5 5.5 L1.64 4.46 L2.04 3.5 L2.67 2.67 L3.5 2.04 L4.46 1.64 L5.5 1.5 Z" fill="#ffffff"/>
+    <path d="M69.5 1.5 L70.54 1.64 L71.5 2.04 L72.33 2.67 L72.96 3.5 L73.36 4.46 L73.5 5.5 L73.5 31.5 L73.36 32.54 L72.96 33.5 L72.33 34.33 L71.5 34.96 L70.54 35.36 L69.5 35.5 L5.5 35.5 L4.46 35.36 L3.5 34.96 L2.67 34.33 L2.04 33.5 L1.64 32.54 L1.5 31.5 L1.5 5.5 L1.64 4.46 L2.04 3.5 L2.67 2.67 L3.5 2.04 L4.46 1.64 L5.5 1.5 Z" fill="none" stroke="#c9cbcd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M69.5 115.5 L70.54 115.64 L71.5 116.04 L72.33 116.67 L72.96 117.5 L73.36 118.46 L73.5 119.5 L73.5 145.5 L73.36 146.54 L72.96 147.5 L72.33 148.33 L71.5 148.96 L70.54 149.36 L69.5 149.5 L5.5 149.5 L4.46 149.36 L3.5 148.96 L2.67 148.33 L2.04 147.5 L1.64 146.54 L1.5 145.5 L1.5 119.5 L1.64 118.46 L2.04 117.5 L2.67 116.67 L3.5 116.04 L4.46 115.64 L5.5 115.5 Z" fill="#ffffff"/>
+    <path d="M69.5 115.5 L70.54 115.64 L71.5 116.04 L72.33 116.67 L72.96 117.5 L73.36 118.46 L73.5 119.5 L73.5 145.5 L73.36 146.54 L72.96 147.5 L72.33 148.33 L71.5 148.96 L70.54 149.36 L69.5 149.5 L5.5 149.5 L4.46 149.36 L3.5 148.96 L2.67 148.33 L2.04 147.5 L1.64 146.54 L1.5 145.5 L1.5 119.5 L1.64 118.46 L2.04 117.5 L2.67 116.67 L3.5 116.04 L4.46 115.64 L5.5 115.5 Z" fill="none" stroke="#c9cbcd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="45.5" y="67.5" fill="#606369" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="12">A self-message</text>
+    <text x="37.5" y="22.5" fill="#1a1c1f" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">A</text>
+    <text x="37.5" y="136.5" fill="#1a1c1f" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">A</text>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101.58" height="55" viewBox="0 0 101.58 55">
+  <g>
+    <path d="M97.08 1.5 L97.85 1.6 L98.58 1.9 L99.2 2.38 L99.68 3 L99.98 3.72 L100.08 4.5 L100.08 50.5 L99.98 51.28 L99.68 52 L99.2 52.62 L98.58 53.1 L97.85 53.4 L97.08 53.5 L4.5 53.5 L3.72 53.4 L3 53.1 L2.38 52.62 L1.9 52 L1.6 51.28 L1.5 50.5 L1.5 4.5 L1.6 3.72 L1.9 3 L2.38 2.38 L3 1.9 L3.72 1.6 L4.5 1.5 Z" fill="#ffffff"/>
+    <path d="M97.08 1.5 L97.85 1.6 L98.58 1.9 L99.2 2.38 L99.68 3 L99.98 3.72 L100.08 4.5 L100.08 50.5 L99.98 51.28 L99.68 52 L99.2 52.62 L98.58 53.1 L97.85 53.4 L97.08 53.5 L4.5 53.5 L3.72 53.4 L3 53.1 L2.38 52.62 L1.9 52 L1.6 51.28 L1.5 50.5 L1.5 4.5 L1.6 3.72 L1.9 3 L2.38 2.38 L3 1.9 L3.72 1.6 L4.5 1.5 Z" fill="none" stroke="#c9cbcd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50.79" fill="#1a1c1f" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle"><tspan x="50.79" y="22.5">First line</tspan><tspan x="50.79" y="40.5">Second line</tspan></text>
+  </g>
+</svg>

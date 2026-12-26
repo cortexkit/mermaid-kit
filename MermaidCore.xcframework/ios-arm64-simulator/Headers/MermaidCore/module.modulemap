@@ -1,0 +1,4 @@
+module MermaidCore {
+    header "MermaidCore.h"
+    export *
+}

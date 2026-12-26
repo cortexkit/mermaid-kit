@@ -1,0 +1,11 @@
+[
+  {"name":"flow", "width":346, "dark":false, "source":"flowchart LR\n A[Write] --> B{Review}\n B -->|Yes| C[Publish]\n B -->|No| A", "svg":"flow.svg"},
+  {"name":"sequence", "width":346, "dark":false, "source":"sequenceDiagram\n  Alice->>Bob: Hello\n  Bob-->>Alice: Hello again", "svg":"sequence.svg"},
+  {"name":"pie", "width":346, "dark":false, "source":"pie title Time\n  \"Design\" : 32\n  \"Build\" : 54\n  \"Test\" : 14", "svg":"pie.svg"},
+  {"name":"unicode", "width":346, "dark":false, "source":"flowchart TD\n  A[\"España & 東京\"] --> B[\"İstanbul\"]", "svg":"unicode.svg"},
+  {"name":"loop-dark", "width":346, "dark":true, "source":"flowchart TD\n  A[Change ready] --> B{Tests pass?}\n  B -->|Yes| C[Upload]\n  B -->|No| D[Repair]\n  D --> B", "svg":"loop-dark.svg"},
+  {"name":"sequence-dark", "width":346, "dark":true, "source":"sequenceDiagram\n  participant P as Phone\n  participant C as Computer\n  participant F as Fonso\n  P->>C: Send message\n  C->>F: Start the turn\n  F-->>C: Reply with a diagram\n  C-->>P: Show the reply", "svg":"sequence-dark.svg"},
+  {"name":"pie-dark", "width":346, "dark":true, "source":"pie title Where the week went\n  \"Design\" : 30\n  \"Building\" : 45\n  \"Testing\" : 25", "svg":"pie-dark.svg"},
+  {"name":"unsupported", "width":346, "dark":false, "source":"unsupportedDiagram\n A --> B", "svg":null},
+  {"name":"oversize", "width":346, "dark":false, "source":"flowchart TD\n", "append":{"text":"A-->B\n", "count":4096}, "svg":null}
+]

@@ -1,0 +1,18 @@
+[workspace]
+members = ["bridge"]
+resolver = "3"
+
+[profile.release]
+opt-level = "s"
+# Keep only the layout code reachable from the single C entry point.
+lto = "fat"
+codegen-units = 1
+panic = "unwind"
+debug = false
+
+# Cargo only reads patches from the root workspace, not a git dependency.
+[patch.crates-io]
+parley_engine = { git = "https://github.com/cortexkit/rune.git", rev = "edc7f0841f51ead3a619688da41560cd50e86678" }
+wgpu-hal = { git = "https://github.com/cortexkit/rune.git", rev = "edc7f0841f51ead3a619688da41560cd50e86678" }
+naga = { git = "https://github.com/cortexkit/rune.git", rev = "edc7f0841f51ead3a619688da41560cd50e86678" }
+winit = { git = "https://github.com/cortexkit/rune.git", rev = "edc7f0841f51ead3a619688da41560cd50e86678" }

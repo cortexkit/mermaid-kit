@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115.63" height="119" viewBox="0 0 115.63 119">
+  <g>
+    <path d="M57.81 37.5 L57.81 76.6" fill="none" stroke="#858689" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M57.81 81.5 L54.11 73 L61.51 73 Z" fill="#858689"/>
+    <path d="M111.13 1.5 L111.9 1.6 L112.63 1.9 L113.25 2.38 L113.72 3 L114.02 3.72 L114.13 4.5 L114.13 34.5 L114.02 35.28 L113.72 36 L113.25 36.62 L112.63 37.1 L111.9 37.4 L111.13 37.5 L4.5 37.5 L3.72 37.4 L3 37.1 L2.38 36.62 L1.9 36 L1.6 35.28 L1.5 34.5 L1.5 4.5 L1.6 3.72 L1.9 3 L2.38 2.38 L3 1.9 L3.72 1.6 L4.5 1.5 Z" fill="#ffffff"/>
+    <path d="M111.13 1.5 L111.9 1.6 L112.63 1.9 L113.25 2.38 L113.72 3 L114.02 3.72 L114.13 4.5 L114.13 34.5 L114.02 35.28 L113.72 36 L113.25 36.62 L112.63 37.1 L111.9 37.4 L111.13 37.5 L4.5 37.5 L3.72 37.4 L3 37.1 L2.38 36.62 L1.9 36 L1.6 35.28 L1.5 34.5 L1.5 4.5 L1.6 3.72 L1.9 3 L2.38 2.38 L3 1.9 L3.72 1.6 L4.5 1.5 Z" fill="none" stroke="#c9cbcd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M92.79 81.5 L93.57 81.6 L94.29 81.9 L94.91 82.38 L95.39 83 L95.69 83.72 L95.79 84.5 L95.79 114.5 L95.69 115.28 L95.39 116 L94.91 116.62 L94.29 117.1 L93.57 117.4 L92.79 117.5 L22.84 117.5 L22.06 117.4 L21.34 117.1 L20.71 116.62 L20.24 116 L19.94 115.28 L19.84 114.5 L19.84 84.5 L19.94 83.72 L20.24 83 L20.71 82.38 L21.34 81.9 L22.06 81.6 L22.84 81.5 Z" fill="#ffffff"/>
+    <path d="M92.79 81.5 L93.57 81.6 L94.29 81.9 L94.91 82.38 L95.39 83 L95.69 83.72 L95.79 84.5 L95.79 114.5 L95.69 115.28 L95.39 116 L94.91 116.62 L94.29 117.1 L93.57 117.4 L92.79 117.5 L22.84 117.5 L22.06 117.4 L21.34 117.1 L20.71 116.62 L20.24 116 L19.94 115.28 L19.84 114.5 L19.84 84.5 L19.94 83.72 L20.24 83 L20.71 82.38 L21.34 81.9 L22.06 81.6 L22.84 81.5 Z" fill="none" stroke="#c9cbcd" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="57.81" y="23.5" fill="#1a1c1f" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">España &amp; 東京</text>
+    <text x="57.81" y="103.5" fill="#1a1c1f" font-family="system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle">İstanbul</text>
+  </g>
+</svg>

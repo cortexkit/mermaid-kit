@@ -1,0 +1,13 @@
+/target/
+/.build/
+/.swiftpm/
+DerivedData/
+.DS_Store
+
+# Under .cortexkit/, git tracks only these; internal docs and private scripts
+# stay local.
+.cortexkit/*
+!.cortexkit/release-notes/
+!.cortexkit/rules/
+!.cortexkit/WORKER.md
+!.cortexkit/*.jsonc
